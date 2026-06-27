@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Post-Call Processing Pipeline — System Design & Implementation Challenge
 
 ## Overview
@@ -241,3 +242,7 @@ cp SUBMISSION_TEMPLATE.md SUBMISSION.md
 ## Questions?
 
 If anything is ambiguous, **state your assumption and proceed.** The follow-up discussion is where we explore assumptions — the submission is where you show your thinking.
+=======
+# AgenticUniverse
+Backend system design assignment for a scalable post-call processing pipeline with rate limiting, task scheduling, retry mechanisms, audit logging, and recording management using FastAPI, Celery, Redis, and PostgreSQL.
+>>>>>>> 95676272e01f3040eadfa31a923410a0c4e3d0d9
